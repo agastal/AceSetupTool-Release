@@ -30,6 +30,7 @@ da mirror o collegamenti indicati da terzi.
 - confronto tra setup ed esportazione CSV;
 - esportazione in PDF paginato dei valori correnti del setup;
 - importazione e archivio locale della telemetria MoTeC;
+- importazione dei risultati EVO e consultazione delle classifiche complete per auto e circuito;
 - confronto animato tra un giro archiviato e un file MoTeC `.ld` esterno;
 - diagnostica su pressioni, temperature, sospensioni, camber e altezza;
 - grafici e mappe del circuito;

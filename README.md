@@ -29,6 +29,7 @@ from mirrors or third-party links.
 - compare setups and export CSV files;
 - export the current setup values to a paginated PDF;
 - import MoTeC telemetry into a local archive;
+- import EVO session results and browse complete classifications by car and circuit;
 - compare an archived lap with an external MoTeC `.ld` file using animated trajectories;
 - diagnose tyre pressures, temperatures, suspension, camber and ride height;
 - display charts and track maps;

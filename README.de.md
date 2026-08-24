@@ -29,6 +29,7 @@ Dateien von Spiegelservern oder über Links Dritter herunter.
 - Setups vergleichen und als CSV exportieren;
 - aktuelle Setup-Werte als mehrseitige PDF-Datei exportieren;
 - MoTeC-Telemetrie in ein lokales Archiv importieren;
+- EVO-Sitzungsergebnisse importieren und vollständige Klassifikationen nach Fahrzeug und Strecke anzeigen;
 - eine archivierte Runde animiert mit einer externen MoTeC-`.ld`-Datei vergleichen;
 - Reifendruck, Temperaturen, Aufhängung, Sturz und Bodenfreiheit diagnostizieren;
 - Diagramme und Streckenkarten anzeigen;

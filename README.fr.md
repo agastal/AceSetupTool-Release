@@ -30,6 +30,7 @@ d'exécutables depuis des miroirs ou des liens tiers.
 - comparaison de setups et exportation CSV ;
 - exportation des valeurs actuelles du setup dans un PDF paginé ;
 - importation de la télémétrie MoTeC dans une archive locale ;
+- importation des résultats EVO et consultation des classements complets par voiture et circuit ;
 - comparaison animée d'un tour archivé avec un fichier MoTeC `.ld` externe ;
 - diagnostic des pressions et températures des pneus, des suspensions, du carrossage et
   de la hauteur de caisse ;

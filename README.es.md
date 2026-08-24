@@ -30,6 +30,7 @@ desde espejos ni enlaces de terceros.
 - comparación de reglajes y exportación CSV;
 - exportación a PDF paginado de los valores actuales del reglaje;
 - importación de telemetría MoTeC a un archivo local;
+- importación de resultados EVO y consulta de clasificaciones completas por coche y circuito;
 - comparación animada de una vuelta archivada con un archivo MoTeC `.ld` externo;
 - diagnóstico de presiones, temperaturas, suspensión, caída y altura;
 - gráficos y mapas del circuito;

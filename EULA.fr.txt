@@ -1,0 +1,158 @@
+ACE SETUP TOOL — CONTRAT DE LICENCE UTILISATEUR FINAL (EULA)
+TRADUCTION FRANÇAISE DE COURTOISIE
+
+Version 1 — 2026
+
+Cette traduction est fournie pour faciliter la consultation. En cas de divergence
+involontaire, le texte anglais de EULA.en.txt prévaut dans la mesure permise par la
+législation applicable.
+
+IMPORTANT : LISEZ CE CONTRAT AVANT D'INSTALLER OU D'UTILISER ACE SETUP TOOL.
+EN INSTALLANT, COPIANT OU UTILISANT LE LOGICIEL, VOUS ACCEPTEZ CES CONDITIONS. SI VOUS
+NE LES ACCEPTEZ PAS, N'INSTALLEZ PAS ET N'UTILISEZ PAS LE LOGICIEL, ET SUPPRIMEZ-EN
+TOUTES LES COPIES.
+
+1. PARTIES ET DÉFINITIONS
+
+« Auteur » ou « Concédant » désigne Adriano Gastaldello, la personne physique qui
+publie ACE Setup Tool par l'intermédiaire de son dépôt GitHub officiel. L'Auteur est
+une personne physique, et non une société. « Logiciel » désigne ACE Setup Tool sous
+forme binaire, sa documentation et toute mise à jour fournie par l'Auteur. « Dépôt
+officiel » désigne le dépôt GitHub identifié comme officiel dans la documentation
+accompagnant le Logiciel.
+
+2. OCTROI GRATUIT DE LICENCE
+
+Sous réserve du présent Contrat, l'Auteur vous accorde gratuitement une licence limitée,
+non exclusive, non transférable, non sous-licenciable et révocable pour installer et
+utiliser des copies binaires officielles et non modifiées du Logiciel sur des appareils
+que vous contrôlez, à des fins personnelles ou professionnelles licites. Vous pouvez
+effectuer une copie de sauvegarde raisonnable à des fins de restauration, à condition
+de conserver intactes toutes les mentions légales.
+
+Le Logiciel est concédé sous licence, et non vendu. Aucun droit de propriété ou sur le
+code source n'est transféré.
+
+3. RESTRICTIONS
+
+Sauf autorisation écrite préalable de l'Auteur, vous ne pouvez pas :
+(a) redistribuer, reproduire sur un miroir, republier, téléverser ou mettre autrement le
+    Logiciel à la disposition de tiers, y compris dans un autre produit ou service ;
+(b) vendre, louer, donner en crédit-bail, prêter, sous-licencier le Logiciel ou facturer
+    son accès ;
+(c) modifier, adapter, traduire le Logiciel ou créer des œuvres dérivées ;
+(d) décompiler, désassembler, effectuer de l'ingénierie inverse ou tenter autrement de
+    découvrir le code source, les algorithmes, protocoles ou structures internes ;
+(e) contourner des restrictions techniques ou utiliser le Logiciel illégalement ; ou
+(f) supprimer ou modifier les mentions de copyright, licence, marque ou attribution.
+
+Ces restrictions ne s'appliquent pas dans la mesure où une disposition impérative de
+la législation applicable vous accorde expressément un droit auquel il ne peut être
+renoncé par contrat. Lorsque cette législation l'exige, vous devez d'abord demander à
+l'Auteur les informations nécessaires à l'interopérabilité et utiliser toute
+information autorisée uniquement à cette fin légale.
+
+4. DISTRIBUTION OFFICIELLE ET MISES À JOUR
+
+GitHub Releases dans le Dépôt officiel est l'unique canal public de distribution
+autorisé. Ne vous fiez pas aux copies obtenues auprès de miroirs ou de tiers non
+autorisés. L'Auteur peut modifier, suspendre ou interrompre le Logiciel ou sa
+disponibilité à tout moment. Les mises à jour peuvent ajouter, supprimer ou modifier
+des fonctions et être soumises aux présentes conditions ou à des conditions de
+remplacement présentées avec la mise à jour.
+
+5. PROPRIÉTÉ
+
+L'Auteur conserve tous les droits, titres et intérêts sur le Logiciel, sa conception,
+son identité visuelle et sa documentation, à l'exception des composants tiers. Tous les
+droits non expressément accordés sont réservés. La disponibilité gratuite ne place pas
+le Logiciel dans le domaine public et n'en fait pas un logiciel open source.
+
+6. COMPOSANTS TIERS
+
+Le Logiciel comprend des composants concédés sous licence par des tiers, notamment
+Microsoft et d'autres fournisseurs. Leurs avis et conditions de licence figurent dans
+THIRD-PARTY-NOTICES.txt et dans le répertoire third-party joint. Ces conditions
+prévalent pour les composants tiers concernés lorsqu'elles accordent des droits ou
+imposent des obligations différents du présent Contrat.
+
+Vous ne recevez aucun droit d'utiliser les noms, logos ou marques de Microsoft ou de
+tout autre fournisseur. Dans la mesure maximale permise par la loi, Microsoft et les
+autres fournisseurs : (i) fournissent leurs composants « EN L'ÉTAT » et sans garantie,
+condition ou assistance ; (ii) n'assument aucune responsabilité envers vous pour les
+réclamations ou dommages découlant de ces composants ; et (iii) sont des tiers
+bénéficiaires prévus des restrictions et protections du présent Contrat dans la mesure
+requise par leurs licences applicables. Le présent Contrat n'accorde sur aucun composant
+tiers des droits plus étendus que ceux permis par sa propre licence.
+
+7. FICHIERS, DONNÉES ET SAUVEGARDES DE L'UTILISATEUR
+
+Le Logiciel traite les fichiers de setup et de télémétrie sélectionnés ou générés sur
+votre appareil et y stocke ses paramètres et sa base de données locale. Il vous
+incombe de disposer de sauvegardes et de vérifier les résultats avant de vous y fier.
+Le Logiciel n'est pas un service de sauvegarde. Vous ne devez pas transmettre de
+données confidentielles ou personnelles par une Issue ou un canal d'assistance public,
+sauf si vous souhaitez les rendre publiques.
+
+8. COMPATIBILITÉ AVEC LE JEU ; ABSENCE D'AFFILIATION
+
+Le Logiciel est un utilitaire indépendant et non officiel. Il n'est ni affilié à, ni
+approuvé, ni pris en charge par Kunos Simulazioni ou par l'éditeur d'Assetto Corsa EVO.
+Les noms de produits et les marques appartiennent à leurs propriétaires. Les mises à
+jour du jeu peuvent modifier les formats de fichiers ou le comportement et rendre le
+Logiciel inexact ou incompatible. Vous êtes responsable du respect des conditions du
+jeu et de la conservation de sauvegardes avant que le Logiciel ne modifie un fichier.
+
+9. ABSENCE DE GARANTIE
+
+DANS LA MESURE MAXIMALE PERMISE PAR LA LÉGISLATION APPLICABLE, LE LOGICIEL, LA
+DOCUMENTATION, LES MISES À JOUR ET L'ASSISTANCE SONT FOURNIS « EN L'ÉTAT » ET « SELON
+DISPONIBILITÉ », AVEC TOUS LEURS DÉFAUTS ET SANS GARANTIE NI CONDITION EXPRESSE,
+IMPLICITE OU LÉGALE, NOTAMMENT DE QUALITÉ MARCHANDE, DE QUALITÉ SATISFAISANTE,
+D'ADÉQUATION À UN USAGE PARTICULIER, D'EXACTITUDE, DE NON-CONTREFAÇON, DE DISPONIBILITÉ
+OU DE FONCTIONNEMENT SANS ERREUR. L'AUTEUR NE GARANTIT PAS LES TEMPS AU TOUR, LES
+PERFORMANCES DU VÉHICULE, LA COMPATIBILITÉ, LA CONSERVATION DES DONNÉES OU L'EXACTITUDE
+DES RÉSULTATS.
+
+10. LIMITATION DE RESPONSABILITÉ
+
+DANS LA MESURE MAXIMALE PERMISE PAR LA LÉGISLATION APPLICABLE, L'AUTEUR ET LES
+FOURNISSEURS TIERS NE SERONT PAS RESPONSABLES DES DOMMAGES INDIRECTS, ACCESSOIRES,
+SPÉCIAUX, CONSÉCUTIFS, EXEMPLAIRES OU PUNITIFS, NI DE LA PERTE DE DONNÉES, SETUPS,
+TÉLÉMÉTRIE, BÉNÉFICES, ACTIVITÉ, CLIENTÈLE OU OPPORTUNITÉS, DÉCOULANT DU LOGICIEL OU
+S'Y RAPPORTANT, MÊME S'ILS ONT ÉTÉ INFORMÉS DE CETTE POSSIBILITÉ. LORSQUE LA
+RESPONSABILITÉ NE PEUT LÉGALEMENT ÊTRE EXCLUE, ELLE EST LIMITÉE UNIQUEMENT DANS LA
+MESURE PERMISE PAR LA LÉGISLATION APPLICABLE.
+
+11. DROITS IMPÉRATIFS
+
+Aucune disposition du présent Contrat n'exclut ni ne limite les droits, recours,
+garanties ou responsabilités que la législation applicable ne permet pas d'exclure ou
+de limiter, notamment les droits impératifs des consommateurs. Les articles 9 et 10 ne
+s'appliquent que dans la mesure où ils sont licites dans votre juridiction.
+
+12. DURÉE ET RÉSILIATION
+
+Le présent Contrat reste en vigueur jusqu'à sa résiliation. Votre licence prend fin
+automatiquement en cas de violation substantielle. À la résiliation, vous devez cesser
+d'utiliser le Logiciel et supprimer toutes les copies en votre possession ou sous votre
+contrôle, à l'exception de celles que la législation applicable vous oblige à
+conserver. Les dispositions relatives à la propriété, aux conditions des tiers, aux
+garanties, à la responsabilité et à l'interprétation survivent à la résiliation.
+
+13. DISPOSITIONS GÉNÉRALES
+
+Si une disposition est inexécutoire, elle sera limitée ou supprimée uniquement dans la
+mesure minimale nécessaire et les autres dispositions resteront en vigueur. Le défaut
+d'application d'une disposition ne constitue pas une renonciation. Vous ne pouvez pas
+céder le présent Contrat sans l'autorisation écrite de l'Auteur. Le présent Contrat,
+LICENSE.txt et les conditions applicables des tiers constituent l'intégralité de
+l'accord relatif au Logiciel et remplacent les déclarations antérieures sur le même
+sujet. Le présent Contrat ne désigne aucun tribunal, for ou droit applicable
+particulier ; les règles impératives applicables déterminent ces questions.
+
+14. CONTACT
+
+Utilisez les Issues ou le canal de contact indiqué dans le Dépôt officiel. N'envoyez
+pas de télémétrie privée, de fichiers de setup, de journaux ou de données personnelles
+par l'intermédiaire d'une Issue publique.

@@ -1,6 +1,6 @@
 # Release media
 
-**English** | [Italiano](README.it.md) | [Español](README.es.md)
+**English** | [Italiano](README.it.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
 
 Selected screenshots:
 

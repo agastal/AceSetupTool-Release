@@ -1,6 +1,6 @@
 # Medios para las versiones
 
-[English](README.md) | [Italiano](README.it.md) | **Español**
+[English](README.md) | [Italiano](README.it.md) | **Español** | [Français](README.fr.md) | [Deutsch](README.de.md)
 
 Capturas seleccionadas:
 

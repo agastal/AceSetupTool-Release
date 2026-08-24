@@ -1,6 +1,6 @@
 # ACE Setup Tool
 
-[English](README.md) | **Italiano** | [Español](README.es.md)
+[English](README.md) | **Italiano** | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
 
 ACE Setup Tool è un'applicazione desktop per Windows che consente di gestire,
 confrontare e analizzare i setup delle vetture in **Assetto Corsa EVO**. Legge e
@@ -33,7 +33,7 @@ da mirror o collegamenti indicati da terzi.
 - confronto animato tra un giro archiviato e un file MoTeC `.ld` esterno;
 - diagnostica su pressioni, temperature, sospensioni, camber e altezza;
 - grafici e mappe del circuito;
-- interfaccia in italiano, inglese e spagnolo;
+- interfaccia in italiano, inglese, spagnolo, francese e tedesco;
 - tema chiaro/scuro coordinato con Windows.
 
 ## Requisiti
@@ -147,8 +147,9 @@ ACE Setup Tool è **freeware proprietario**, distribuito soltanto in forma binar
 essere usato gratuitamente alle condizioni della [licenza italiana](LICENSE.it.txt) e
 della [EULA italiana](EULA.it.txt). Il testo inglese della [licenza](LICENSE.txt) e
 della [EULA](EULA.en.txt) prevale nei limiti consentiti dalla legge applicabile.
-È disponibile anche la traduzione [spagnola](LICENSE.es.txt) con la relativa
-[EULA](EULA.es.txt).
+Sono disponibili anche le traduzioni [spagnola](LICENSE.es.txt),
+[francese](LICENSE.fr.txt) e [tedesca](LICENSE.de.txt), con le relative EULA in
+[spagnolo](EULA.es.txt), [francese](EULA.fr.txt) e [tedesco](EULA.de.txt).
 
 Le licenze e attribuzioni dei componenti inclusi sono disponibili in
 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) e nella cartella

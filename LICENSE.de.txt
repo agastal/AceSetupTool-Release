@@ -1,0 +1,45 @@
+ACE SETUP TOOL — HINWEIS ZUR PROPRIETÄREN FREEWARE-LIZENZ
+DEUTSCHE HÖFLICHKEITSÜBERSETZUNG
+
+Diese Übersetzung dient der leichteren Orientierung. Bei unbeabsichtigten Abweichungen
+ist der englische Text in LICENSE.txt maßgebend, soweit das anwendbare Recht dies
+zulässt.
+
+Copyright © 2026 Adriano Gastaldello.
+Alle Rechte vorbehalten.
+
+In diesem Hinweis bezeichnet „Autor“ Adriano Gastaldello, die natürliche Person, die
+ACE Setup Tool über das offizielle GitHub-Repository veröffentlicht. Der Autor wird
+nicht als Unternehmen dargestellt.
+
+ACE Setup Tool ist proprietäre Freeware. Der Autor gestattet Endbenutzern, unveränderte
+offizielle Binärkopien kostenlos herunterzuladen, zu installieren und zu verwenden,
+vorbehaltlich des mit der Software bereitgestellten Endbenutzer-Lizenzvertrags
+(EULA.de.txt).
+
+Quellcode wird weder lizenziert noch verbreitet. Soweit die EULA oder zwingendes Recht
+es nicht ausdrücklich erlaubt, wird keine Erlaubnis erteilt, ACE Setup Tool zu kopieren,
+weiterzuverbreiten, zu spiegeln, erneut zu veröffentlichen, zu verkaufen, zu vermieten,
+unterzulizenzieren, zu verändern, zu übersetzen, abgeleitete Werke davon zu erstellen,
+zu dekompilieren, zu disassemblieren oder zurückzuentwickeln oder rechtliche Hinweise
+zu entfernen.
+
+Offizielle Binärversionen werden ausschließlich über GitHub Releases im offiziellen
+Repository bereitgestellt. Die kostenlose Verfügbarkeit stellt die Software weder in
+die Gemeinfreiheit noch macht sie sie zu Open-Source-Software.
+
+Mit ACE Setup Tool gelieferte Software Dritter bleibt Eigentum ihrer jeweiligen
+Rechteinhaber und unterliegt ihren eigenen Lizenzbedingungen. Diese Bedingungen und
+erforderlichen Namensnennungen sind in THIRD-PARTY-NOTICES.txt und im beigefügten
+Verzeichnis third-party aufgeführt. Widerspricht eine Drittanbieterlizenz diesem
+Hinweis in Bezug auf eine Drittanbieterkomponente, gilt jene Lizenz nur für diese
+Komponente vorrangig.
+
+ACE Setup Tool ist ein unabhängiges, inoffizielles Projekt. Es ist weder mit Kunos
+Simulazioni oder dem Herausgeber von Assetto Corsa EVO verbunden noch von diesen
+genehmigt oder unterstützt. Produktnamen und Marken gehören ihren jeweiligen
+Eigentümern.
+
+Die Nutzung der Software unterliegt der EULA. Bewahren Sie LICENSE.txt, die zutreffende
+Übersetzung, die EULA, THIRD-PARTY-NOTICES.txt und das Verzeichnis third-party mit jeder
+zulässigen Kopie der Software auf.

@@ -1,0 +1,43 @@
+ACE SETUP TOOL — AVIS DE LICENCE DE FREEWARE PROPRIÉTAIRE
+TRADUCTION FRANÇAISE DE COURTOISIE
+
+Cette traduction est fournie pour faciliter la consultation. En cas de divergence
+involontaire, le texte anglais de LICENSE.txt prévaut dans la mesure permise par la
+législation applicable.
+
+Copyright © 2026 Adriano Gastaldello.
+Tous droits réservés.
+
+Dans le présent avis, « Auteur » désigne Adriano Gastaldello, la personne physique qui
+publie ACE Setup Tool par l'intermédiaire de son dépôt GitHub officiel. L'Auteur n'est
+pas présenté comme une société.
+
+ACE Setup Tool est un freeware propriétaire. L'Auteur accorde aux utilisateurs finaux
+l'autorisation de télécharger, d'installer et d'utiliser gratuitement des copies
+binaires officielles et non modifiées, sous réserve du Contrat de licence utilisateur
+final (EULA.fr.txt) fourni avec le Logiciel.
+
+Aucun code source n'est concédé sous licence ou distribué. Sauf autorisation expresse
+de l'EULA ou d'une disposition légale impérative, aucune autorisation n'est accordée
+pour copier, redistribuer, reproduire sur un miroir, republier, vendre, louer,
+sous-licencier, modifier, traduire, créer des œuvres dérivées, décompiler, désassembler
+ou effectuer de l'ingénierie inverse sur ACE Setup Tool, ni pour supprimer ses mentions
+légales.
+
+Les versions binaires officielles sont mises à disposition exclusivement via GitHub
+Releases dans le dépôt officiel. Leur mise à disposition gratuite ne place pas le
+Logiciel dans le domaine public et n'en fait pas un logiciel open source.
+
+Les logiciels tiers inclus avec ACE Setup Tool restent la propriété de leurs titulaires
+respectifs et sont régis par leurs propres conditions de licence. Ces conditions et les
+attributions requises figurent dans THIRD-PARTY-NOTICES.txt et dans le répertoire
+third-party joint. Si une licence tierce entre en conflit avec le présent avis au sujet
+d'un composant tiers, cette licence prévaut uniquement pour le composant concerné.
+
+ACE Setup Tool est un projet indépendant et non officiel. Il n'est ni affilié à, ni
+approuvé, ni pris en charge par Kunos Simulazioni ou par l'éditeur d'Assetto Corsa EVO.
+Les noms de produits et les marques appartiennent à leurs propriétaires respectifs.
+
+L'utilisation du Logiciel est soumise à l'EULA. Conservez LICENSE.txt, la traduction
+applicable, l'EULA, THIRD-PARTY-NOTICES.txt et le répertoire third-party avec chaque
+copie autorisée du Logiciel.

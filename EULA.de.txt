@@ -1,0 +1,156 @@
+ACE SETUP TOOL — ENDBENUTZER-LIZENZVERTRAG (EULA)
+DEUTSCHE HÖFLICHKEITSÜBERSETZUNG
+
+Version 1 — 2026
+
+Diese Übersetzung dient der leichteren Orientierung. Bei unbeabsichtigten Abweichungen
+ist der englische Text in EULA.en.txt maßgebend, soweit das anwendbare Recht dies
+zulässt.
+
+WICHTIG: LESEN SIE DIESEN VERTRAG, BEVOR SIE ACE SETUP TOOL INSTALLIEREN ODER NUTZEN.
+DURCH INSTALLATION, KOPIEREN ODER NUTZUNG DER SOFTWARE AKZEPTIEREN SIE DIESE
+BEDINGUNGEN. WENN SIE DIESE NICHT AKZEPTIEREN, INSTALLIEREN ODER NUTZEN SIE DIE
+SOFTWARE NICHT UND LÖSCHEN SIE ALLE KOPIEN.
+
+1. PARTEIEN UND DEFINITIONEN
+
+„Autor“ oder „Lizenzgeber“ bezeichnet Adriano Gastaldello, die natürliche Person, die
+ACE Setup Tool über das offizielle GitHub-Repository veröffentlicht. Der Autor ist eine
+natürliche Person, kein Unternehmen. „Software“ bezeichnet ACE Setup Tool in Binärform,
+seine Dokumentation und alle vom Autor bereitgestellten Updates. „Offizielles
+Repository“ bezeichnet das GitHub-Repository, das in der Begleitdokumentation der
+Software als offiziell angegeben ist.
+
+2. KOSTENLOSE LIZENZGEWÄHRUNG
+
+Vorbehaltlich dieses Vertrags gewährt Ihnen der Autor kostenlos eine beschränkte,
+nicht ausschließliche, nicht übertragbare, nicht unterlizenzierbare und widerrufliche
+Lizenz, unveränderte offizielle Binärkopien der Software auf von Ihnen kontrollierten
+Geräten für rechtmäßige private oder geschäftliche Zwecke zu installieren und zu
+nutzen. Sie dürfen eine angemessene Sicherungskopie zu Wiederherstellungszwecken
+erstellen, sofern alle rechtlichen Hinweise unverändert bleiben.
+
+Die Software wird lizenziert, nicht verkauft. Es werden weder Eigentumsrechte noch
+Rechte am Quellcode übertragen.
+
+3. BESCHRÄNKUNGEN
+
+Ohne vorherige schriftliche Genehmigung des Autors dürfen Sie nicht:
+(a) die Software weiterverbreiten, spiegeln, erneut veröffentlichen, hochladen oder
+    Dritten anderweitig zugänglich machen, auch nicht als Teil eines anderen Produkts
+    oder Dienstes;
+(b) die Software verkaufen, vermieten, verleasen, verleihen oder unterlizenzieren oder
+    Entgelt für den Zugriff verlangen;
+(c) die Software verändern, anpassen, übersetzen oder abgeleitete Werke erstellen;
+(d) die Software dekompilieren, disassemblieren, zurückentwickeln oder anderweitig
+    versuchen, Quellcode, Algorithmen, Protokolle oder interne Strukturen zu ermitteln;
+(e) technische Beschränkungen umgehen oder die Software rechtswidrig nutzen; oder
+(f) Hinweise zu Copyright, Lizenz, Marken oder Namensnennung entfernen oder ändern.
+
+Diese Beschränkungen gelten nicht, soweit zwingendes anwendbares Recht Ihnen
+ausdrücklich ein Recht gewährt, auf das vertraglich nicht verzichtet werden kann.
+Soweit dieses Recht es verlangt, müssen Sie zunächst die für Interoperabilität
+benötigten Informationen beim Autor anfordern und zulässige Informationen
+nur für diesen gesetzlichen Zweck verwenden.
+
+4. OFFIZIELLE VERBREITUNG UND UPDATES
+
+GitHub Releases im Offiziellen Repository ist der einzige autorisierte öffentliche
+Vertriebskanal. Verlassen Sie sich nicht auf Kopien von Spiegelservern oder unbefugten
+Dritten. Der Autor kann die Software oder ihre Verfügbarkeit jederzeit ändern,
+aussetzen oder einstellen. Updates können Funktionen hinzufügen, entfernen oder ändern
+und diesen Bedingungen oder mit dem Update vorgelegten Ersatzbedingungen unterliegen.
+
+5. EIGENTUM
+
+Der Autor behält sämtliche Rechte, Titel und Interessen an der Software, ihrem Design,
+ihrer Kennzeichnung und Dokumentation, ausgenommen Komponenten Dritter. Alle nicht
+ausdrücklich gewährten Rechte bleiben vorbehalten. Die kostenlose Verfügbarkeit stellt
+die Software weder in die Gemeinfreiheit noch macht sie sie zu Open-Source-Software.
+
+6. KOMPONENTEN DRITTER
+
+Die Software enthält von Dritten lizenzierte Komponenten, darunter Microsoft und
+andere Anbieter. Deren Hinweise und Lizenzbedingungen sind in
+THIRD-PARTY-NOTICES.txt und im beigefügten Verzeichnis third-party aufgeführt. Diese
+Bedingungen gelten für die jeweiligen Drittanbieterkomponenten vorrangig, soweit sie
+andere Rechte gewähren oder andere Anforderungen stellen als dieser Vertrag.
+
+Sie erhalten kein Recht, Namen, Logos oder Marken von Microsoft oder anderen Anbietern
+zu verwenden. Soweit gesetzlich zulässig, (i) stellen Microsoft und die anderen
+Anbieter ihre Komponenten „WIE BESEHEN“ und ohne Gewährleistungen, Bedingungen oder
+Support bereit; (ii) haften sie Ihnen nicht für Ansprüche oder Schäden aus diesen
+Komponenten; und (iii) sind sie vorgesehene Drittbegünstigte der Beschränkungen und
+Schutzbestimmungen dieses Vertrags, soweit ihre jeweiligen Lizenzbedingungen dies
+verlangen. Dieser Vertrag gewährt an keiner Drittanbieterkomponente weitergehende
+Rechte, als deren eigene Lizenz zulässt.
+
+7. BENUTZERDATEIEN, DATEN UND SICHERUNGEN
+
+Die Software verarbeitet auf Ihrem Gerät ausgewählte oder erzeugte Setup- und
+Telemetriedateien und speichert dort ihre Einstellungen und lokale Datenbank. Sie sind
+für Sicherungen und die Prüfung der Ergebnisse verantwortlich, bevor Sie sich darauf
+verlassen. Die Software ist kein Sicherungsdienst. Sie dürfen vertrauliche oder
+personenbezogene Daten nicht über eine öffentliche Issue oder einen öffentlichen
+Supportkanal übermitteln, sofern Sie diese nicht veröffentlichen möchten.
+
+8. SPIELKOMPATIBILITÄT; KEINE VERBINDUNG
+
+Die Software ist ein unabhängiges, inoffizielles Werkzeug. Sie ist weder mit Kunos
+Simulazioni oder dem Herausgeber von Assetto Corsa EVO verbunden noch von diesen
+genehmigt oder unterstützt. Produktnamen und Marken gehören ihren Eigentümern. Updates
+des Spiels können Dateiformate oder Verhalten ändern und die Software ungenau oder
+inkompatibel machen. Sie sind dafür verantwortlich, die Bedingungen des Spiels
+einzuhalten und Sicherungen anzulegen, bevor die Software Dateien verändert.
+
+9. KEINE GEWÄHRLEISTUNG
+
+SOWEIT NACH ANWENDBAREM RECHT ZULÄSSIG, WERDEN DIE SOFTWARE, DOKUMENTATION, UPDATES UND
+DER SUPPORT „WIE BESEHEN“ UND „WIE VERFÜGBAR“, MIT ALLEN FEHLERN UND OHNE
+AUSDRÜCKLICHE, STILLSCHWEIGENDE ODER GESETZLICHE GEWÄHRLEISTUNGEN ODER BEDINGUNGEN
+BEREITGESTELLT, EINSCHLIESSLICH HANDELSÜBLICHKEIT, ZUFRIEDENSTELLENDER QUALITÄT,
+EIGNUNG FÜR EINEN BESTIMMTEN ZWECK, GENAUIGKEIT, NICHTVERLETZUNG, VERFÜGBARKEIT UND
+FEHLERFREIEM BETRIEB. DER AUTOR GARANTIERT WEDER RUNDENZEITEN, FAHRZEUGLEISTUNG,
+KOMPATIBILITÄT, DATENERHALT NOCH KORREKTE ERGEBNISSE.
+
+10. HAFTUNGSBESCHRÄNKUNG
+
+SOWEIT NACH ANWENDBAREM RECHT ZULÄSSIG, HAFTEN DER AUTOR UND DRITTANBIETER NICHT FÜR
+INDIREKTE, ZUFÄLLIGE, BESONDERE, FOLGE-, EXEMPLARISCHE ODER STRAFSCHÄDEN ODER FÜR DEN
+VERLUST VON DATEN, SETUPS, TELEMETRIE, GEWINNEN, GESCHÄFTEN, FIRMENWERT ODER CHANCEN,
+DIE AUS DER SOFTWARE ENTSTEHEN ODER MIT IHR ZUSAMMENHÄNGEN, AUCH WENN SIE AUF DIE
+MÖGLICHKEIT HINGEWIESEN WURDEN. WO EINE HAFTUNG RECHTLICH NICHT AUSGESCHLOSSEN WERDEN
+KANN, IST SIE NUR IN DEM NACH ANWENDBAREM RECHT ZULÄSSIGEN UMFANG BESCHRÄNKT.
+
+11. ZWINGENDE RECHTE
+
+Keine Bestimmung dieses Vertrags schließt Rechte, Rechtsbehelfe, Gewährleistungen oder
+Haftungen aus oder beschränkt sie, soweit das anwendbare Recht einen Ausschluss oder
+eine Beschränkung nicht zulässt, einschließlich zwingender Verbraucherrechte. Die
+Abschnitte 9 und 10 gelten nur, soweit dies in Ihrer Rechtsordnung zulässig ist.
+
+12. LAUFZEIT UND BEENDIGUNG
+
+Dieser Vertrag gilt bis zu seiner Beendigung. Ihre Lizenz endet automatisch bei einem
+wesentlichen Verstoß. Bei Beendigung müssen Sie die Nutzung der Software einstellen
+und alle Kopien in Ihrem Besitz oder unter Ihrer Kontrolle löschen, ausgenommen Kopien,
+die Sie nach anwendbarem Recht aufbewahren müssen. Die Bestimmungen über Eigentum,
+Drittanbieterbedingungen, Gewährleistung, Haftung und Auslegung gelten nach der
+Beendigung fort.
+
+13. ALLGEMEINE BESTIMMUNGEN
+
+Ist eine Bestimmung nicht durchsetzbar, wird sie nur im mindestens erforderlichen
+Umfang beschränkt oder entfernt; die übrigen Bestimmungen bleiben wirksam. Die
+Nichtdurchsetzung einer Bestimmung ist kein Verzicht. Sie dürfen diesen Vertrag ohne
+schriftliche Genehmigung des Autors nicht abtreten. Dieser Vertrag, LICENSE.txt und die
+anwendbaren Drittanbieterbedingungen bilden die vollständige Vereinbarung über die
+Software und ersetzen frühere Erklärungen zum selben Gegenstand. Dieser Vertrag legt
+kein bestimmtes Gericht, keinen Gerichtsstand und kein bestimmtes anwendbares Recht
+fest; die anwendbaren zwingenden Vorschriften bestimmen diese Fragen.
+
+14. KONTAKT
+
+Verwenden Sie die Issues oder den im Offiziellen Repository genannten Kontaktkanal.
+Senden Sie keine private Telemetrie, Setup-Dateien, Protokolle oder personenbezogenen
+Daten über eine öffentliche Issue.

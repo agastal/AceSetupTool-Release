@@ -31,6 +31,7 @@ da mirror o collegamenti indicati da terzi.
 - esportazione in PDF paginato dei valori correnti del setup;
 - importazione e archivio locale della telemetria MoTeC;
 - importazione dei risultati EVO e consultazione delle classifiche complete per auto e circuito;
+- dashboard Live con dati di guida in tempo reale e feedback localizzato dalla Shared Memory di ACE;
 - confronto animato tra un giro archiviato e un file MoTeC `.ld` esterno;
 - diagnostica su pressioni, temperature, sospensioni, camber e altezza;
 - grafici e mappe del circuito;
@@ -68,6 +69,16 @@ ACE Setup Tool è uno strumento **approvato da Red Kongs**.
 
 ## Anteprima
 
+### Dashboard Live
+
+<p align="center">
+  <img src="media/10-live-it.png" alt="Dashboard Live con dati di guida e feedback in tempo reale" width="70%"/>
+</p>
+
+La dashboard Live legge la Shared Memory di ACE e riunisce in una vista responsive
+velocità, marcia, RPM, carburante, pedali, tempi di giro e settore, delta, posizione,
+stato di gomme ed elettronica e dati della sessione. Suggerimenti positivi e correttivi
+localizzati usano icone a colori e la dimensione del testo si configura nelle Impostazioni.
 ### Setup e parametri degli pneumatici
 
 <p align="center">

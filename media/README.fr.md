@@ -9,7 +9,8 @@ Captures sélectionnées :
 - `06-risultati-segnalazioni.png` — résultats du diagnostic ;
 - `07-risultati-grafici.png` — graphiques de télémétrie ;
 - `08-preparazione.png` — préparation et état des données ;
-- `09-risultati-telemetria.png` — comparaison animée avec une télémétrie MoTeC externe.
+- `09-risultati-telemetria.png` — comparaison animée avec une télémétrie MoTeC externe ;
+- `10-live-fr.png` — tableau de bord de course en direct avec chronos, pneus, électronique et conseils de pilotage.
 
 Marque d'approbation :
 

@@ -30,6 +30,7 @@ Dateien von Spiegelservern oder über Links Dritter herunter.
 - aktuelle Setup-Werte als mehrseitige PDF-Datei exportieren;
 - MoTeC-Telemetrie in ein lokales Archiv importieren;
 - EVO-Sitzungsergebnisse importieren und vollständige Klassifikationen nach Fahrzeug und Strecke anzeigen;
+- Live-Dashboard mit Echtzeit-Fahrdaten und lokalisiertem Feedback aus dem ACE Shared Memory;
 - eine archivierte Runde animiert mit einer externen MoTeC-`.ld`-Datei vergleichen;
 - Reifendruck, Temperaturen, Aufhängung, Sturz und Bodenfreiheit diagnostizieren;
 - Diagramme und Streckenkarten anzeigen;
@@ -69,6 +70,16 @@ ACE Setup Tool ist ein **von Red Kongs anerkanntes** Werkzeug.
 
 ## Vorschau
 
+### Live-Dashboard
+
+<p align="center">
+  <img src="media/10-live-de.png" alt="Live-Dashboard mit Fahrdaten und Feedback in Echtzeit" width="70%"/>
+</p>
+
+Das Live-Dashboard liest das ACE Shared Memory und vereint Geschwindigkeit, Gang,
+Drehzahl, Kraftstoff, Pedale, Runden- und Sektorzeiten, Delta, Position, Reifen- und
+Elektronikstatus sowie Sitzungsdaten in einer responsiven Ansicht. Lokalisierte positive
+und korrigierende Hinweise nutzen farbige Symbole; die Textgröße ist einstellbar.
 ### Setup und Reifenparameter
 
 <p align="center">

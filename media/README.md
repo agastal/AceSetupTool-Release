@@ -9,7 +9,8 @@ Selected screenshots:
 - `06-risultati-segnalazioni.png` — diagnostic findings;
 - `07-risultati-grafici.png` — telemetry charts;
 - `08-preparazione.png` — data preparation and status;
-- `09-risultati-telemetria.png` — animated comparison with external MoTeC telemetry.
+- `09-risultati-telemetria.png` — animated comparison with external MoTeC telemetry;
+- `10-live-en.png` — live race dashboard with timing, tyres, electronics and driving feedback.
 
 Approval mark:
 

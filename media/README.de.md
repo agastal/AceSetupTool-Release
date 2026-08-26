@@ -9,7 +9,8 @@ Ausgewählte Screenshots:
 - `06-risultati-segnalazioni.png` — Diagnoseergebnisse;
 - `07-risultati-grafici.png` — Telemetriediagramme;
 - `08-preparazione.png` — Datenvorbereitung und Status;
-- `09-risultati-telemetria.png` — animierter Vergleich mit externer MoTeC-Telemetrie.
+- `09-risultati-telemetria.png` — animierter Vergleich mit externer MoTeC-Telemetrie;
+- `10-live-de.png` — Live-Renndashboard mit Zeiten, Reifen, Elektronik und Fahrhinweisen.
 
 Anerkennungszeichen:
 

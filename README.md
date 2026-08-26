@@ -30,6 +30,7 @@ from mirrors or third-party links.
 - export the current setup values to a paginated PDF;
 - import MoTeC telemetry into a local archive;
 - import EVO session results and browse complete classifications by car and circuit;
+- monitor real-time driving data and localized feedback through the ACE Shared Memory Live dashboard;
 - compare an archived lap with an external MoTeC `.ld` file using animated trajectories;
 - diagnose tyre pressures, temperatures, suspension, camber and ride height;
 - display charts and track maps;
@@ -67,6 +68,16 @@ ACE Setup Tool is a tool **approved by Red Kongs**.
 
 ## Preview
 
+### Live dashboard
+
+<p align="center">
+  <img src="media/10-live-en.png" alt="Live dashboard with real-time driving data and feedback" width="70%"/>
+</p>
+
+The Live dashboard reads ACE Shared Memory and brings speed, gear, RPM, fuel, pedals,
+lap and sector timing, delta, position, tyre and electronics status and session data
+into one responsive view. Localized positive and corrective suggestions use clear
+colour-coded icons, and the text size can be adjusted in Settings.
 ### Setup and tyre parameters
 
 <p align="center">
